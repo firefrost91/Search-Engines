@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug QryEval (HW1-Train-0)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/QryEval.py",
+      "args": ["TEST_DIR/HW1-Train-0.param"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "subProcess": true
+    }
+  ]
+}
